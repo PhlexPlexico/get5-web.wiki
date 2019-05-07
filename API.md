@@ -1,5 +1,3 @@
-# API
-
 **This page is currently under maintenance.**
 This page has all the calls listed within the `api.py` file. Most of these calls include direct interaction with the GameServer, via `get5_apistats`.
 
