@@ -3,4 +3,4 @@
 * [Match](https://github.com/PhlexPlexico/get5-web/wiki/Match)
 
 ## Installation
-* [How-To - Ubutnu 16.04 Apache2](https://github.com/PhlexPlexico/get5-web/wiki/Installation)
+* [How-To - Ubuntu 16.04 Apache2](https://github.com/PhlexPlexico/get5-web/wiki/Installation)
