@@ -98,7 +98,7 @@ cd ../
 
 ## 8: Logo Support
 
-> If you want logos to be available to use from your panel, these should be uploaded into `get5/static/img/logos`. A good source is http://csgo-data.com/. They can also be uploaded through the UI when creating a team. _Please make sure your images are < 16kB in size, PNG/SVG, and 64x64px in size._
+> If you want logos to be available to use from your panel, these should be uploaded into `get5/static/resource/csgo/resource/flash/econ/tournaments/team`. A good source is http://csgo-data.com/. They can also be uploaded through the UI when creating a team. _Please make sure your images are < 16kB in size, PNG/SVG, and 64x64px in size._
 
 ## 9: WSGI Configuration
 
