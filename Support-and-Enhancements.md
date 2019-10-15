@@ -9,3 +9,6 @@ For most enhancements where data is required to be stored, a few different modif
 Last but not least, run tests. If you're making changes to the core logic, you must make changes to the tests in order for it to pass CI. There are a few things you need to do if you're adding in new values to baseline, or modifying baseline functionality.
 ## Updating tests
 If you're updating any of the main classes (Match, Team, User, Server, etc.) you *must* update the [get5 tests](https://github.com/PhlexPlexico/get5-web/blob/master/get5/get5_test.py) to include your new columns, or the tests will fail. After you make the changes in the main test file, you will have to go to whichever test file that you made changes to in the respective `_test.py` file. Once tests pass locally, feel free to create a merge request/pull request and it will be reviewed.
+
+# Reporting Bugs
+When reporting bugs, please give the exact details to what is happening. If at all possible, _please_ provide a log file, especially if it's a database issue. I cannot debug your installation if you give me nothing to work with. 
