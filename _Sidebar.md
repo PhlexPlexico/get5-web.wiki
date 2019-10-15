@@ -4,3 +4,6 @@
 
 ## Installation
 * [How-To - Ubuntu 16.04 Apache2](https://github.com/PhlexPlexico/get5-web/wiki/Installation)
+
+## Support
+* [Request Features/Implementing Enhancements](https://github.com/PhlexPlexico/get5-web/wiki/Support-and-Enhancements)
