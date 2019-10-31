@@ -174,7 +174,7 @@ service apache2 restart
 ```sh
 service apache2 restart
 ```
-
+**PLEASE NOTE YOU STILL NEED HTTP IN ORDER FOR THE PLUGIN TO COMMUNICATE (SteamExtensions)**
 ## 12: Finished
 
 > Navigate to your sub domain in the browser and view the finished results.
