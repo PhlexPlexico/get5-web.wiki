@@ -7,3 +7,4 @@
 
 ## Support
 * [Request Features/Implementing Enhancements](https://github.com/PhlexPlexico/get5-web/wiki/Support-and-Enhancements)
+* [Demo Locations](https://github.com/PhlexPlexico/get5-web/wiki/Demo-Locations)
